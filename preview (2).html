@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEON SPACE — Будущее уже здесь</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080b14;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 9%;
+    background: #0c1020;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #8b5cf6;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: radial-gradient(circle at center, #342064, #080b14 65%);
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.hero p {
+    color: #b7b7c9;
+    font-size: 18px;
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+.btn {
+    margin-top: 30px;
+    padding: 15px 32px;
+    border: none;
+    border-radius: 10px;
+    background: #8b5cf6;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #6d28d9;
+    transform: translateY(-4px);
+}
+
+section {
+    padding: 75px 9%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    padding: 30px;
+    background: #12182a;
+    border: 1px solid #292445;
+    border-radius: 16px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #8b5cf6;
+}
+
+.card h3 {
+    color: #a78bfa;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #b7b7c9;
+    line-height: 1.6;
+}
+
+.about {
+    text-align: center;
+    background: #0c1020;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    color: #b7b7c9;
+    line-height: 1.8;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    color: #777;
+    background: #080b14;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">NEON SPACE</div>
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#features">Возможности</a>
+        <a href="#about">О проекте</a>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <h1>Будущее <span>уже здесь</span></h1>
+    <p>
+        Открой для себя мир искусственного интеллекта,
+        современных технологий и безграничных возможностей.
+    </p>
+    <button class="btn" onclick="showMessage()">
+        Исследовать
+    </button>
+</section>
+
+<section id="features">
+    <h2 class="section-title">Наши направления</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🤖 Искусственный интеллект</h3>
+            <p>Узнай, как нейросети меняют современный мир и помогают людям.</p>
+        </div>
+
+        <div class="card">
+            <h3>💻 Программирование</h3>
+            <p>Создавай сайты, приложения и собственные цифровые проекты.</p>
+        </div>
+
+        <div class="card">
+            <h3>🚀 Инновации</h3>
+            <p>Исследуй технологии, которые определяют наше будущее.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="section-title">О NEON SPACE</h2>
+    <p>
+        NEON SPACE — пространство для тех, кто интересуется
+        технологиями, любит создавать новое и хочет быть
+        частью цифрового будущего.
+    </p>
+</section>
+</main>
+
+<footer>
+    © 2026 NEON SPACE. Все права защищены.
+</footer>
+
+<script>
+function showMessage() {
+    alert("Добро пожаловать в NEON SPACE! 🚀");
+}
+</script>
+
+</body>
+</html>
